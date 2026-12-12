@@ -5,7 +5,7 @@ require_once 'db.php';
 // Configuration
 $anythingllm_host = 'http://127.0.0.1:3001';
 $workspace_slug   = 'tarot';
-$api_key          = '82WA3JE-N91MAY5-QQHARDZ-KCAK8ER'; // Ensure this matches test_conn.php
+$api_key          = 'your own api key'; // Ensure this matches test_conn.php
 
 $anythingllm_url  = "{$anythingllm_host}/api/v1/workspace/{$workspace_slug}/chat";
 
